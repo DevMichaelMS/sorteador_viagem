@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lobster&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="@@END_CSS">
+    <title>Bora Viajar?</title>
+</head>
+
+<body>
+    <main>
+        <h1>Quais lugares você deseja visitar?</h1>
+        <h4>(Separados por vírgula)</h4>
+        <p>Lembre-se iremos sortear o seu destino, então aproveite a brincadeira !</p>
+        <form id="sorteio-form">
+            <div>
+                <label for="numero-maximo"></label>
+                <input type="text" id="lista-lugares" name="lista-lugares" placeholder="Ex: Praia, Monte Verde, Paranapiacaba" required>
+            </div>
+            <button type="submit">Sortear Lugar</button>
+        </form>
+        <div class="resultado">
+            O lugar sorteado foi: <span id="lugar-sorteado"></span>
+        </div>
+    </main>
+    <script src="@@END_JS"></script>
+</body>
+
+</html>
